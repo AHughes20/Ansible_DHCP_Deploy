@@ -1,0 +1,23 @@
+#
+# DHCP Server Configuration file.
+#   see /usr/share/doc/dhcp-server/dhcpd.conf.example
+#   see dhcpd.conf(5) man page
+#
+subnet x.x.x.x netmask x.x.x.x {
+  range x.x.x.x x.x.x.x;
+  option routers x.x.x.x;
+  option domain-name-servers x.x.x.x;
+}
+
+subnet x.x.x.x netmask x.x.x.x {
+  range x.x.x.x x.x.x.x;
+  option routers x.x.x.x;
+  option domain-name-servers x.x.x.x;
+}
+
+subnet x.x.x.x netmask x.x.x.x {
+  range x.x.x.x x.x.x.x;
+  option routers x.x.x.x;
+  option domain-name-servers x.x.x.x;
+}
+
